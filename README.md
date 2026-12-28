@@ -28,7 +28,7 @@
 
 | | |
 | :--- | :--- |
-| **Education** | B.Tech in Information Technology — Indian Institute of Information Technology (IIIT), Allahabad (CGPA: 8.39) |
+| **Education** | B.Tech in Information Technology — Indian Institute of Information Technology (IIIT), Allahabad (CGPA: 8.25) |
 | **Currently Building** | Cross-platform mobile applications with Flutter & Dart and real-time backends with Node.js/WebSockets |
 | **Open Source** | Active contributor to open-source programs (GSSoC & SSoC) and collaborative software initiatives |
 | **Focus Areas** | Cross-Platform Mobile (Flutter) · Real-Time Systems · Event-Driven Architecture · Competitive Programming |
